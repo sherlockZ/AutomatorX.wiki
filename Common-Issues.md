@@ -3,9 +3,9 @@ Mainly about the WebDriverAgent
 
 ## The bundle “WebDriverAgentRunner” couldn’t be loaded because it is damaged or missing necessary resources. Try reinstalling the bundle.
 
-Gitter上的回答 by <https://github.com/CXingL>
+run完`./Scripts/bootstrap.sh`把需要的库都down下来了,但是`WebDriverAgent.xcodeproj`并没自动添加, 需要手动添加.
+将`WebDriverAgentLib.framework`、`KissXML.framework`、`RoutingHTTPSever.framework`和`WebDriverAgent.framework`这四个库到WebDriverAgentRunner这个Scheme里面就可以了
 
-删除了重新安装也没有用， 添加了frameworks后好了
 
 ## How to keep iPhone screen on ?
 1. 通用/自动锁定 改成**永不**
